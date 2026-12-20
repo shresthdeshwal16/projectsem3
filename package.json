@@ -1,0 +1,22 @@
+{
+  "name": "mt2-labexam",
+  "version": "1.0.0",
+  "description": "Hotel Room Booking Application - MT2 Lab Exam (Set H)",
+  "main": "expressApp.js",
+  "scripts": {
+    "start": "node expressApp.js",
+    "dev": "node --watch expressApp.js"
+  },
+  "keywords": [
+    "nodejs",
+    "express",
+    "mongodb",
+    "rest-api"
+  ],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
